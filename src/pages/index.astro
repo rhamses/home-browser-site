@@ -1,17 +1,187 @@
 ---
+const APP_NAME = 'Home Browser';
+const TAGLINE = 'A nova aba que vira sua home: notícias, favoritos e atalhos — rápido e bonito.';
 
+import '../styles/global.css';
+
+const BASE_URL = import.meta.env.BASE_URL;
+
+// Preencha com os links reais quando publicar nas lojas:
+const STORE_LINKS = {
+	chrome: '#',
+	edge: '#',
+	firefox: '#',
+};
+
+function isRealLink(href: string) {
+	return href && href !== '#';
+}
 ---
 
-<html lang="en">
+<html lang="pt-BR">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+
+		<title>{APP_NAME} — Extensão para nova aba</title>
+		<meta name="description" content={TAGLINE} />
+
+		<meta property="og:title" content={`${APP_NAME} — Extensão para nova aba`} />
+		<meta property="og:description" content={TAGLINE} />
+		<meta property="og:type" content="website" />
+
+		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+		<link rel="icon" href="favicon.ico" />
 	</head>
+
 	<body>
-		<h1>Astro</h1>
+		<header class="nav">
+			<div class="container nav-inner">
+				<a class="brand" href={BASE_URL}>
+					<span class="logo" aria-hidden="true"></span>
+					<span>{APP_NAME}</span>
+				</a>
+				<nav class="nav-links" aria-label="Navegação">
+					<a href="#recursos">Recursos</a>
+					<a href="#faq">FAQ</a>
+					<a class="btn btn-primary" href="#instalar">Instalar</a>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-grid">
+					<div>
+						<span class="pill"><span class="dot" aria-hidden="true"></span> Extensão para Chrome, Edge e Firefox</span>
+						<h1>Sua nova aba, do seu jeito.</h1>
+						<p class="lead">{TAGLINE}</p>
+
+						<div id="instalar" class="cta-row">
+							<a
+								class={`btn btn-primary`}
+								href={STORE_LINKS.chrome}
+								rel="noreferrer"
+								target={isRealLink(STORE_LINKS.chrome) ? '_blank' : undefined}
+								aria-disabled={isRealLink(STORE_LINKS.chrome) ? 'false' : 'true'}
+							>
+								Instalar no Chrome
+							</a>
+							<a
+								class="btn"
+								href={STORE_LINKS.edge}
+								rel="noreferrer"
+								target={isRealLink(STORE_LINKS.edge) ? '_blank' : undefined}
+								aria-disabled={isRealLink(STORE_LINKS.edge) ? 'false' : 'true'}
+							>
+								Instalar no Edge
+							</a>
+							<a
+								class="btn"
+								href={STORE_LINKS.firefox}
+								rel="noreferrer"
+								target={isRealLink(STORE_LINKS.firefox) ? '_blank' : undefined}
+								aria-disabled={isRealLink(STORE_LINKS.firefox) ? 'false' : 'true'}
+							>
+								Instalar no Firefox
+							</a>
+						</div>
+
+						<p class="small">
+							{!isRealLink(STORE_LINKS.chrome) || !isRealLink(STORE_LINKS.edge) || !isRealLink(STORE_LINKS.firefox)
+								? 'Dica: edite os links das lojas no arquivo src/pages/index.astro quando publicar.'
+								: 'Leva menos de 30 segundos para instalar.'}
+						</p>
+					</div>
+
+					<div class="card preview" aria-label="Prévia (mock) da nova aba">
+						<div class="preview-top">
+							<div class="window-dots" aria-hidden="true">
+								<span></span><span></span><span></span>
+							</div>
+							<div class="searchbar" aria-hidden="true">
+								<span>Pesquisar…</span>
+								<span class="kbd">Ctrl / ⌘ K</span>
+							</div>
+						</div>
+						<div class="preview-body">
+							<div class="tile">
+								<strong>Atalhos</strong>
+								<p>Fixe seus sites e abra em 1 clique.</p>
+							</div>
+							<div class="tile">
+								<strong>Notícias</strong>
+								<p>Categorias, feeds e controle do que aparece.</p>
+							</div>
+							<div class="tile">
+								<strong>Favoritos</strong>
+								<p>Organize e encontre rápido o que importa.</p>
+							</div>
+							<div class="tile">
+								<strong>Backup</strong>
+								<p>Exporte/importe seus dados locais quando precisar.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="recursos" class="section">
+				<div class="container">
+					<h2>Feito para abrir e usar.</h2>
+					<div class="grid-3">
+						<div class="feature">
+							<div class="icon" aria-hidden="true">⚡</div>
+							<h3>Rápido</h3>
+							<p>Interface leve para você chegar no conteúdo sem fricção.</p>
+						</div>
+						<div class="feature">
+							<div class="icon" aria-hidden="true">🧭</div>
+							<h3>Organizado</h3>
+							<p>Atalhos, favoritos e leitura diária num lugar só.</p>
+						</div>
+						<div class="feature">
+							<div class="icon" aria-hidden="true">🔒</div>
+							<h3>Seus dados</h3>
+							<p>Configurações e preferências no seu navegador (com exportação quando quiser).</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="faq" class="section">
+				<div class="container">
+					<h2>FAQ</h2>
+					<div class="faq">
+						<details>
+							<summary>Funciona em quais navegadores?</summary>
+							<p>Chrome e Edge (compatíveis com extensões do Chromium) e Firefox.</p>
+						</details>
+						<details>
+							<summary>Precisa criar conta?</summary>
+							<p>Não. A experiência foi pensada para funcionar sem cadastro.</p>
+						</details>
+						<details>
+							<summary>Como faço backup das minhas configurações?</summary>
+							<p>Você pode exportar/importar os dados locais pela própria interface da extensão.</p>
+						</details>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<div class="footer-row">
+					<div>© {new Date().getFullYear()} {APP_NAME}</div>
+					<div>
+						<a href="#instalar">Instalar</a>
+						<span aria-hidden="true"> · </span>
+						<a href="#recursos">Recursos</a>
+					</div>
+				</div>
+			</div>
+		</footer>
 	</body>
 </html>

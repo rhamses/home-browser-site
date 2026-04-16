@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "name": "Últimas Notícias",
+      "slug": "ultimasnoticias",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><rect x='3' y='2' width='14' height='18' rx='2' fill='#1A73E8'/><rect x='5' y='4' width='10' height='2' rx='0.5' fill='#E8F0FE'/><rect x='5' y='8' width='8' height='1.5' rx='0.5' fill='#AECBFA'/><rect x='5' y='11' width='10' height='1.5' rx='0.5' fill='#AECBFA'/><circle cx='18' cy='7' r='4.5' fill='#EA4335'/><path fill='#FFF' d='M16.2 6h3.6v.9h-3.6zm0 1.8h3.6v.9h-3.6z'/></svg>"
+    },
+    {
+      "name": "Economia",
+      "slug": "economia",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><rect x='4' y='14' width='4' height='6' rx='1' fill='#34A853'/><rect x='10' y='10' width='4' height='10' rx='1' fill='#FBBC04'/><rect x='16' y='6' width='4' height='14' rx='1' fill='#4285F4'/><path fill='none' stroke='#188038' stroke-width='1.4' stroke-linecap='round' d='M5.5 8.5L8.5 5.5L12 9l3.5-3.5l2.5 3'/></svg>"
+    },
+    {
+      "name": "Educação",
+      "slug": "educacao",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='10' r='5' fill='#7E57C2'/><path fill='#5E35B1' d='M2 9l10-4 10 4-10 4z'/><path fill='#B39DDB' d='M6 11v5l6 3 6-3v-5l-6 3z'/><rect x='10' y='16' width='4' height='5' rx='1' fill='#4527A0'/></svg>"
+    },
+    {
+      "name": "Esportes",
+      "slug": "esportes",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9' fill='#2E7D32'/><path fill='none' stroke='#E8F5E9' stroke-width='1' d='M12 4v16M5 12h14M6.5 6.5l11 11M17.5 6.5l-11 11'/><polygon points='12,7 15.5,12.5 8.5,12.5' fill='#A5D6A7'/></svg>"
+    },
+    {
+      "name": "Justiça",
+      "slug": "justica",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><path fill='#6D4C41' d='M4 20h16v2H4z'/><path fill='#8D6E63' d='M9 4h6v3H9z'/><path fill='#5D4037' d='M7 7h10l-1 12H8L7 7z'/><path fill='#A1887F' d='M2 8h20v1H2z'/><circle cx='12' cy='8' r='2' fill='#D7CCC8'/></svg>"
+    },
+    {
+      "name": "Política",
+      "slug": "politica",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><path fill='#1565C0' d='M4 20h16v2H4z'/><path fill='#C62828' d='M6 8h12v10H6z'/><path fill='#FFF' d='M8 10h8v1.5H8zm0 3h8v1.5H8zm0 3h5v1.5H8z'/><path fill='#0D47A1' d='M4 8h16l-2-4H6L4 8z'/><circle cx='12' cy='5' r='1.5' fill='#FFD54F'/></svg>"
+    },
+    {
+      "name": "Saúde",
+      "slug": "saude",
+      "iconSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' aria-hidden='true'><rect x='3' y='3' width='18' height='18' rx='4' fill='#E3F2FD'/><path fill='#E53935' d='M11 7h2v4h4v2h-4v4h-2v-4H7v-2h4z'/><circle cx='18' cy='6' r='3' fill='#66BB6A'/><path fill='#FFF' d='M17 5.5h2v1h-2zm0 1.5h2v1h-2z' opacity='.9'/></svg>"
+    }
+  ],
+  "feeds": {
+    "ultimasnoticias": [
+      "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+    ],
+    "direitos-humanos": [
+      "https://agenciabrasil.ebc.com.br/rss/direitos-humanos/feed.xml"
+    ],
+    "economia": ["https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"],
+    "educacao": ["https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml"],
+    "esportes": ["https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml"],
+    "geral": ["https://agenciabrasil.ebc.com.br/rss/geral/feed.xml"],
+    "internacional": [
+      "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml"
+    ],
+    "justica": ["https://agenciabrasil.ebc.com.br/rss/justica/feed.xml"],
+    "politica": ["https://agenciabrasil.ebc.com.br/rss/politica/feed.xml"],
+    "saude": ["https://agenciabrasil.ebc.com.br/rss/saude/feed.xml"]
+  }
+}
